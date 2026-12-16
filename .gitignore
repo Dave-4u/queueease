@@ -1,0 +1,11 @@
+# Things that are made automatically and should not be shared
+.venv/
+__pycache__/
+.pytest_cache/
+backend/data/
+backend/backups/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk

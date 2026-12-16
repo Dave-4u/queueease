@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The QueueEase icon: a cream ticket with a notch on each side, and three dots
+     (people in a queue) where the front one is bigger - "you're up". -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- the ticket, with half-circle notches cut into the left and right sides -->
+    <path android:fillColor="#FFFBF3E8"
+        android:pathData="M32,36 L76,36 Q80,36 80,40 L80,48 A6,6 0 0,0 80,60 L80,68 Q80,72 76,72 L32,72 Q28,72 28,68 L28,60 A6,6 0 0,0 28,48 L28,40 Q28,36 32,36 Z" />
+    <!-- three people in the queue -->
+    <path android:fillColor="#FF221D3B" android:pathData="M38,54 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <path android:fillColor="#FF221D3B" android:pathData="M50,54 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <path android:fillColor="#FFE4613F" android:pathData="M66,54 m-6.5,0 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0" />
+</vector>
